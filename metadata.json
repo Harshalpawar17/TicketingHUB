@@ -1,0 +1,6 @@
+{
+  "name": "Ticketing Hub",
+  "description": "A modern enterprise customer operations, CRM, task support, and SLA compliance platform built with the MySage design system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
